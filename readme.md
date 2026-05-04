@@ -77,7 +77,7 @@ Caso qualquer etapa falhe, um e-mail de alerta é disparado automaticamente para
 
 ```bash
 # 1. Clone ou extraia o projeto
-cd robo_remuneracao_executivo_federais
+cd teste_tecnico_oliveira_e_antunes
 
 # 2. Crie e ative um ambiente virtual
 python -m venv venv
