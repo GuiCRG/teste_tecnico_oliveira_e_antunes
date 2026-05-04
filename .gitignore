@@ -1,0 +1,11 @@
+teste_maim.py
+.env/
+.env
+venv
+__pycache__
+__pycache__/
+backup/
+argparse_teste.py
+teste_verificar_ano.py
+downloads/
+final_files/
